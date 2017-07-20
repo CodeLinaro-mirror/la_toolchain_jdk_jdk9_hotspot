@@ -243,6 +243,7 @@ class BinaryTreeDictionary: public FreeBlockDictionary<Chunk_t> {
     _total_size(0), _total_free_blocks(0), _root(0) {}
 
   BinaryTreeDictionary(MemRegion mr);
+  virtual ~BinaryTreeDictionary() {}
 
   // Public accessors
   size_t total_size() const { return _total_size; }

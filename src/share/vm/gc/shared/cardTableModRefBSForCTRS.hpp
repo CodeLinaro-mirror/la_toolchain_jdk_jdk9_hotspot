@@ -37,7 +37,7 @@ class CardTableModRefBSForCTRS: public CardTableModRefBS {
 
 public:
   CardTableModRefBSForCTRS(MemRegion whole_heap);
-  ~CardTableModRefBSForCTRS();
+  virtual ~CardTableModRefBSForCTRS();
 
   virtual void initialize();
 

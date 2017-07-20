@@ -89,6 +89,7 @@ class SpaceMangler: public CHeapObj<mtGC> {
   // should since the mangling is done as part of the constructor
   // for the space.
   SpaceMangler() : _top_for_allocations(NULL) {}
+  virtual ~SpaceMangler() {}
 
   // Methods for top and end that delegate to the specific
   // space type.

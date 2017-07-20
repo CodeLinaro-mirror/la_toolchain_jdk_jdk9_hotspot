@@ -85,7 +85,7 @@ public:
     _buf_size = size;
     _allocated = false;
   }
-  ~SharedPathsMiscInfo() {
+  virtual ~SharedPathsMiscInfo() {
     if (_allocated) {
       FREE_C_HEAP_ARRAY(char, _buf_start);
     }

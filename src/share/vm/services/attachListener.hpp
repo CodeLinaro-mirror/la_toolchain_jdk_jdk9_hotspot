@@ -152,6 +152,7 @@ class AttachOperation: public CHeapObj<mtInternal> {
       set_arg(i, NULL);
     }
   }
+  virtual ~AttachOperation() {}
 
   // complete operation by sending result code and any result data to the client
   virtual void complete(jint result, bufferedStream* result_stream) = 0;

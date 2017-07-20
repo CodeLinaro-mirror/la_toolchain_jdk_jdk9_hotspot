@@ -61,6 +61,7 @@ protected:
 
 public:
   AbsSeq(double alpha = DEFAULT_ALPHA_VALUE);
+  virtual ~AbsSeq() {}
 
   virtual void add(double val); // adds a new element to the sequence
   void add(unsigned val) { add((double) val); }

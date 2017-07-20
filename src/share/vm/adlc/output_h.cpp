@@ -2115,6 +2115,7 @@ class OutputMachOperands : public OutputMap {
 public:
   OutputMachOperands(FILE *hpp, FILE *cpp, FormDict &globals, ArchDesc &AD)
     : OutputMap(hpp, cpp, globals, AD, "MachOperands") {};
+  virtual ~OutputMachOperands() {};
 
   void declaration() { }
   void definition()  { fprintf(_cpp, "enum MachOperands {\n"); }
@@ -2164,6 +2165,7 @@ public:
     : OutputMap(hpp, cpp, globals, AD, "MachOpcodes"),
       begin_inst_chain_rule(-1), end_inst_chain_rule(-1), end_instructions(-1)
   {};
+  virtual ~OutputMachOpcodes() {};
 
   void declaration() { }
   void definition()  { fprintf(_cpp, "enum MachOpcodes {\n"); }

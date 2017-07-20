@@ -172,6 +172,7 @@ protected:
   const TYPES _base;            // Enum of Types type
 
   Type( TYPES t ) : _dual(NULL),  _base(t) {} // Simple types
+  virtual ~Type() {}
   // ~Type();                   // Use fast deallocation
   const Type *hashcons();       // Hash-cons the type
   virtual const Type *filter_helper(const Type *kills, bool include_speculative) const;

@@ -382,6 +382,7 @@ protected:
 public:
   OutputMap (FILE *decl_file, FILE *def_file, FormDict &globals, ArchDesc &AD, const char *name)
     : _hpp(decl_file), _cpp(def_file), _globals(globals), _AD(AD), _name(name) {};
+  virtual ~OutputMap() {};
   // Access files used by this routine
   FILE        *decl_file() { return _hpp; }
   FILE        *def_file()  { return _cpp; }

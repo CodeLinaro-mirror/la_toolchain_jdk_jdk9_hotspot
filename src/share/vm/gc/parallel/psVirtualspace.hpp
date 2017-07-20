@@ -58,7 +58,7 @@ class PSVirtualSpace : public CHeapObj<mtGC> {
   PSVirtualSpace(ReservedSpace rs, size_t alignment);
   PSVirtualSpace(ReservedSpace rs);
 
-  ~PSVirtualSpace();
+  virtual ~PSVirtualSpace();
 
   // Eventually all instances should be created with the above 1- or 2-arg
   // constructors.  Then the 1st constructor below should become protected and

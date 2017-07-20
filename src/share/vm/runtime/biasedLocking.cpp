@@ -73,6 +73,7 @@ class VM_EnableBiasedLocking: public VM_Operation {
 class EnableBiasedLockingTask : public PeriodicTask {
  public:
   EnableBiasedLockingTask(size_t interval_time) : PeriodicTask(interval_time) {}
+  virtual ~EnableBiasedLockingTask() {}
 
   virtual void task() {
     // Use async VM operation to avoid blocking the Watcher thread.

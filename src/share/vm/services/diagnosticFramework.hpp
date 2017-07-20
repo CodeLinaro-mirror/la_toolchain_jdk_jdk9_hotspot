@@ -277,6 +277,7 @@ public:
     _output = output;
     _is_heap_allocated = heap_allocated;
   }
+  virtual ~DCmd() {};
 
   static const char* name() { return "No Name";}
   static const char* description() { return "No Help";}
